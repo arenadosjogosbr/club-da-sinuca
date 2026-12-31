@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "id": "club-da-sinuca",
+      "nome": "Club da Sinuca Online",
+      "versao": "7.1",
+      "versionCode": 40,
+      "apk": "https://carlosduarte82.github.io/club-da-sinuca/assets/apk/ClubDaSinucaOnline-v71.apk",
+      "notas": "Figurinhas só 3D (10 grátis + 10 pacotes, lendárias), tela principal centralizada e fundo preto brilhoso em todas as telas menos a partida."
+    }
+  ],
+  "atualizadoEm": "2026-12-31",
+  "site": "https://carlosduarte82.github.io/club-da-sinuca/"
+}
